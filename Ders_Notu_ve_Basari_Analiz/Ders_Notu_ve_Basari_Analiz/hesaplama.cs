@@ -73,5 +73,38 @@ namespace Ders_Notu_ve_Basari_Analiz
             }
             return ortalamalar;
         }
+
+        //isme gore arama (string metotlari Trim, IndexOf)
+        public static void IsmeGoreAra(string[] isimler, double[,] notlar, int sayi, string aranan)
+        {
+            if (aranan == null)
+            {
+                aranan = "";
+            }
+            aranan = aranan.Trim();
+
+            if (aranan.Length == 0)
+            {
+                Console.WriteLine("Aranacak isim bos olamaz.");
+                return;
+            }
+
+            int bulunan = 0;
+            for (int i = 0; i < sayi; i++)
+            {
+                if (isimler[i].IndexOf(aranan, StringComparison.OrdinalIgnoreCase) >= 0)
+                {
+                    double ort = AgirlikliOrtalama(notlar[i, 0], notlar[i, 1]);
+                    Console.WriteLine("{0}. {1} | Vize: {2} | Final: {3} | Ort: {4:F2} | Harf: {5}",
+                        i + 1, isimler[i], notlar[i, 0], notlar[i, 1], ort, HarfNotu(ort));
+                    bulunan++;
+                }
+            }
+
+            if (bulunan == 0)
+            {
+                Console.WriteLine("Eslesen ogrenci bulunamadi.");
+            }
+        }
     }
 }
