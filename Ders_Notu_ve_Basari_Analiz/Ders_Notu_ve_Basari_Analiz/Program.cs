@@ -11,6 +11,8 @@ namespace Ders_Notu_ve_Basari_Analiz
         static void Main(string[] args)
         {
 
+
+
         }
     }
 }
