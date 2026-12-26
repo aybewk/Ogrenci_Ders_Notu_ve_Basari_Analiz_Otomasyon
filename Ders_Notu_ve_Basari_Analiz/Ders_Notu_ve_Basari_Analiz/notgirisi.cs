@@ -1,0 +1,12 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace Ders_Notu_ve_Basari_Analiz
+{
+    internal class notgirisi
+    {
+    }
+}
