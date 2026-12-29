@@ -61,7 +61,7 @@ namespace Ders_Notu_ve_Basari_Analiz
 
         static void MenuYazdir()
         {
-            Console.WriteLine("=== OGRENCI DERS NOTU VE BASARI ANALIZ OTOMASYONU ===");
+            Console.WriteLine("Ogrenci Ders Notu ve Basari Analiz Otomasyonu");
             Console.WriteLine("1 - Ogrenci ekle (vize / final)");
             Console.WriteLine("2 - Ogrencileri listele");
             Console.WriteLine("3 - Isme gore ara");
